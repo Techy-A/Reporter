@@ -75,14 +75,26 @@ cd frontend && npm run dev:portal
 ```
 
 Open http://localhost:5171, enter the `PP_SETUP_TOKEN` from your `.env`, and scan the QR code with any
-authenticator app. To load sample employees, a leave policy and test questions:
+authenticator app. To load a sample company (8 employees, leave balances, two policies, 12 candidates
+across two interview rounds and a week of Ask HR questions):
 
 ```bash
 cd backend && .venv/Scripts/python -m peoplepilot.dev_seed
 ```
 
-In dev mode the employee portal shows the sign-in code on screen instead of emailing it. Sample employees
-are `neha@acme.co.in` (employee) and `priya@acme.co.in` (interviewer).
+Interviews and help-desk history are only added when `PP_SIMULATOR=true`, and running the seed again
+changes nothing. In dev mode the employee portal shows the sign-in code on screen instead of emailing it.
+Try `neha@acme.co.in` (employee, has leave balances) or `priya@acme.co.in` (interviewer).
+
+### Click-through demo without a server
+
+`npm run build:demo` in `frontend/` builds both apps against recorded sample data into
+`frontend/dist-demo/`, which any static host can serve. Writes are switched off and a small banner says so;
+Ask HR answers its suggested questions. To refresh the recording after changing the backend:
+
+```bash
+cd backend && .venv/Scripts/python -m peoplepilot.demo_export ../frontend/demo
+```
 
 Lost your admin password or authenticator? Run `python -m peoplepilot.reset_admin` from `backend/`.
 
@@ -119,7 +131,7 @@ that file.
 
 ## Status
 
-Tested: 81 backend tests on SQLite, five of five Ask HR checks, the employee and admin flows in a browser, and
+Tested: 82 backend tests on SQLite (also on every push through GitHub Actions), eight of eight Ask HR checks, the employee and admin flows in a browser, and
 the design checks on eight screens.
 
 Not tested yet:
@@ -127,7 +139,7 @@ Not tested yet:
 - Postgres, row-level security and `docker compose`.
 - The live WhatsApp and Telegram APIs.
 
-Built but untried on real infrastructure: emailed sign-in codes (SMTP), GitHub Actions CI (`.github/workflows/ci.yml`),
+Built but untried on real infrastructure: emailed sign-in codes (SMTP),
 Alembic migrations (`backend/alembic`), and `python -m peoplepilot.backup`.
 
 Not built yet: hosting, request forms, Telegram Ask HR, and calendar sync.
