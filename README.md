@@ -131,7 +131,7 @@ that file.
 
 ## Status
 
-Tested: 82 backend tests on SQLite (also on every push through GitHub Actions), eight of eight Ask HR checks, the employee and admin flows in a browser, and
+Tested: 82 backend tests on SQLite (GitHub Actions also runs them on pushes to main and on pull requests), eight of eight Ask HR checks, the employee and admin flows in a browser, and
 the design checks on eight screens.
 
 Not tested yet:
