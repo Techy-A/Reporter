@@ -38,7 +38,9 @@ export function installDemo(rec: Recording, onPost?: (path: string, body: any) =
     await new Promise((r) => setTimeout(r, method === "GET" ? 60 : 350));
     if (method === "GET") {
       const hit = rec.get[key] ?? rec.get[url.pathname];
-      return hit === undefined ? reply(404, { detail: "Not in this demo" }) : reply(200, hit);
+      if (hit === undefined) return reply(404, { detail: "Not in this demo" });
+      if (typeof hit === "string") return new Response(hit, { headers: { "content-type": "text/calendar" } });
+      return reply(200, hit);
     }
     let body: any = {};
     try {
@@ -55,6 +57,21 @@ export function installDemo(rec: Recording, onPost?: (path: string, body: any) =
   tag.setAttribute("role", "note");
   tag.textContent = "Demo with sample data · changes aren't saved";
   document.body.prepend(tag); // a plain bar above the app, so it never covers the phone tab bar or the Ask box
+}
+
+/** In the demo a plain link to /api/... can't reach the fetch stand-in, so fetch the file
+ * through it and save it from memory instead. */
+export async function demoDownload(path: string, filename: string): Promise<void> {
+  const res = await fetch(path);
+  if (!res.ok) return;
+  const url = URL.createObjectURL(await res.blob());
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 export { match as demoMatch, UNKNOWN as demoUnknown, reply as demoReply };
