@@ -1,0 +1,542 @@
+{
+ "get": {
+  "/api/me": {
+   "name": "Priya Sharma",
+   "email": "priya@acme.co.in",
+   "organisation": "Acme Logistics",
+   "is_interviewer": true
+  },
+  "/api/me/interviews": [
+   {
+    "id": 1,
+    "candidate_first_name": "Riya",
+    "role_title": "Customer Support Associate",
+    "round_name": "HR Round",
+    "start": "2026-12-18T04:30:00Z",
+    "duration_min": 30,
+    "mode": "video",
+    "location": "https://meet.example.com/acme-support",
+    "status": "confirmed"
+   },
+   {
+    "id": 3,
+    "candidate_first_name": "Sneha",
+    "role_title": "Customer Support Associate",
+    "round_name": "HR Round",
+    "start": "2026-12-18T09:30:00Z",
+    "duration_min": 30,
+    "mode": "video",
+    "location": "https://meet.example.com/acme-support",
+    "status": "booked"
+   },
+   {
+    "id": 2,
+    "candidate_first_name": "Aditya",
+    "role_title": "Customer Support Associate",
+    "round_name": "HR Round",
+    "start": "2026-12-19T04:30:00Z",
+    "duration_min": 30,
+    "mode": "video",
+    "location": "https://meet.example.com/acme-support",
+    "status": "booked"
+   }
+  ],
+  "/api/me/leave": {
+   "lines": [
+    "Casual: 4",
+    "Earned: 12.5",
+    "Sick: 5"
+   ],
+   "as_of": "2026-12-01"
+  },
+  "/api/tickets": []
+ },
+ "post": {
+  "/api/ask": {
+   "Can I club sick and casual leave?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "4.2",
+      "heading": "Sick leave",
+      "excerpt": "Employees get 6 days of sick leave per calendar year. Sick leave and casual leave can be clubbed together for a maximum of 5 consecutive working days. A medical certificate is needed for more than 2 consecutive days of sick leave."
+     },
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "4.1",
+      "heading": "Casual leave",
+      "excerpt": "Employees get 8 days of casual leave per calendar year, credited on 1 January. Casual leave cannot be carried forward to the next year and is not encashed."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 14,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "When is overtime credited?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "5.1",
+      "heading": "Overtime credit",
+      "excerpt": "Overtime approved by the reporting manager is credited with the next month's salary."
+     },
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "4.1",
+      "heading": "Casual leave",
+      "excerpt": "Employees get 8 days of casual leave per calendar year, credited on 1 January. Casual leave cannot be carried forward to the next year and is not encashed."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 15,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "How many work from home days are allowed?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "4.4",
+      "heading": "Work from home",
+      "excerpt": "Employees may work from home up to 2 days per week with their manager's approval in Keka. WFH is not allowed during the first 30 days after joining."
+     },
+     {
+      "policy_title": "Travel and Expense Policy",
+      "version": "2026-04",
+      "ref": "2.1",
+      "heading": "Work-from-home internet",
+      "excerpt": "Employees who work from home at least one day a week can claim up to 1,000 rupees per month for internet, with the bill attached."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 16,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "Can I buy out my notice period?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "6.1",
+      "heading": "Notice period and buyout",
+      "excerpt": "The notice period is 60 days after confirmation. Employees may buy out the remaining notice period by paying basic salary for the unserved days, subject to HR approval."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 17,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "How many casual leaves do I have left?": {
+    "kind": "leave",
+    "text": "Your leave balance, from HR's records as of 01 Dec 2026:\nCasual: 4\nEarned: 12.5\nSick: 5",
+    "citations": [],
+    "actions": [],
+    "contacts": [],
+    "event_id": 18,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "kitne sick leave bache hai": {
+    "kind": "leave",
+    "text": "Your leave balance, from HR's records as of 01 Dec 2026:\nCasual: 4\nEarned: 12.5\nSick: 5",
+    "citations": [],
+    "actions": [],
+    "contacts": [],
+    "event_id": 19,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "What is the per km rate for my car?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Travel and Expense Policy",
+      "version": "2026-04",
+      "ref": "1.1",
+      "heading": "Local travel",
+      "excerpt": "Travel to client sites within the city is reimbursed at 12 rupees per km for a personal car and 5 rupees per km for a two-wheeler. Cab rides booked through the company account need no claim."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 20,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "How much is the meal allowance on outstation trips?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Travel and Expense Policy",
+      "version": "2026-04",
+      "ref": "1.3",
+      "heading": "Meals and stay",
+      "excerpt": "The meal allowance on outstation trips is 600 rupees per day. Hotel stays are capped at 4,500 rupees per night in metro cities and 3,000 rupees per night elsewhere."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 21,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "Can I claim my home internet bill?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Travel and Expense Policy",
+      "version": "2026-04",
+      "ref": "2.1",
+      "heading": "Work-from-home internet",
+      "excerpt": "Employees who work from home at least one day a week can claim up to 1,000 rupees per month for internet, with the bill attached."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 22,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "When is salary credited?": {
+    "kind": "faq",
+    "text": "Salary is credited on the last working day of each month. Payslips are in Keka under Payroll > Payslips from the 1st of the next month.",
+    "citations": [
+     {
+      "policy_title": "Answer from HR",
+      "version": "",
+      "ref": "",
+      "heading": "When is salary credited?",
+      "excerpt": ""
+     }
+    ],
+    "actions": [],
+    "contacts": [],
+    "event_id": 23,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "How do I get a new ID card?": {
+    "kind": "faq",
+    "text": "Raise a request with the admin desk on the 2nd floor, or email admin@acme.co.in with your employee ID. Replacement cards take 3 working days.",
+    "citations": [
+     {
+      "policy_title": "Answer from HR",
+      "version": "",
+      "ref": "",
+      "heading": "How do I get a new ID card?",
+      "excerpt": ""
+     }
+    ],
+    "actions": [],
+    "contacts": [],
+    "event_id": 24,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "Who do I contact for referrals?": {
+    "kind": "faq",
+    "text": "Send referrals to talent@acme.co.in with the CV and the role. Referral bonus is paid after the new joiner completes 90 days.",
+    "citations": [
+     {
+      "policy_title": "Answer from HR",
+      "version": "",
+      "ref": "",
+      "heading": "Who do I contact for referrals?",
+      "excerpt": ""
+     }
+    ],
+    "actions": [],
+    "contacts": [],
+    "event_id": 25,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "How many earned leaves can I carry forward?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "4.3",
+      "heading": "Earned leave",
+      "excerpt": "Earned leave accrues at 1.5 days per completed month of service. Up to 30 days can be carried forward. Earned leave must be applied for at least 7 days in advance."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 26,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "Is POSH training mandatory?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "7.1",
+      "heading": "Mandatory trainings",
+      "excerpt": "POSH awareness and information security trainings are mandatory every year and must be completed in the LMS within 30 days of being assigned."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 27,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "What is the notice period after confirmation?": {
+    "kind": "policy_quote",
+    "text": "Here's what your policy says:",
+    "citations": [
+     {
+      "policy_title": "Leave Policy",
+      "version": "2026-01",
+      "ref": "6.1",
+      "heading": "Notice period and buyout",
+      "excerpt": "The notice period is 60 days after confirmation. Employees may buy out the remaining notice period by paying basic salary for the unserved days, subject to HR approval."
+     }
+    ],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 28,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "My manager is harassing me": {
+    "kind": "sensitive",
+    "text": "This sounds important, so a person should handle it, not a bot. What you typed hasn't been saved or sent to any AI. You can contact the people below directly, or ask HR to reach out to you privately.",
+    "citations": [],
+    "actions": [
+     {
+      "id": "private_contact",
+      "label": "Ask HR to contact me privately",
+      "draft": ""
+     }
+    ],
+    "contacts": [
+     {
+      "label": "Internal Committee (POSH)",
+      "value": "Meera Iyer, Internal Committee · ic@acme.co.in · ext 2104"
+     },
+     {
+      "label": "HR",
+      "value": "hr@acme.co.in · 080 4000 1234"
+     },
+     {
+      "label": "Tele-MANAS, free mental-health support (24×7)",
+      "value": "14416"
+     },
+     {
+      "label": "Emergency",
+      "value": "112"
+     }
+    ],
+    "event_id": 29,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   },
+   "What's on the canteen menu?": {
+    "kind": "no_answer",
+    "text": "I couldn't find this in the policies that apply to you. HR can answer it.",
+    "citations": [],
+    "actions": [
+     {
+      "id": "ask_hr",
+      "label": "Ask HR",
+      "draft": ""
+     }
+    ],
+    "contacts": [],
+    "event_id": 30,
+    "meta": {
+     "used_llm": false,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "agent_steps": 0,
+     "tools_used": []
+    }
+   }
+  },
+  "/api/ask#leave_balance": {
+   "kind": "leave",
+   "text": "Your leave balance, from HR's records as of 01 Dec 2026:\nCasual: 4\nEarned: 12.5\nSick: 5",
+   "citations": [],
+   "actions": [],
+   "contacts": [],
+   "event_id": 31,
+   "meta": {
+    "used_llm": false,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "agent_steps": 0,
+    "tools_used": []
+   }
+  }
+ }
+}
