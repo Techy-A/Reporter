@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { api, errorText } from "@pp/shared";
+import { api, errorText, Logo } from "@pp/shared";
 import { useAuth } from "../auth";
 
 type LoginOut = { mfa_required: boolean; mfa_setup_required: boolean };
@@ -37,7 +37,7 @@ export default function Login() {
   return (
     <div className="auth-wrap">
       <form className="auth-card card" onSubmit={submit}>
-        <div className="auth-brand"><span className="brand-mark">R</span> Reporter Admin</div>
+        <div className="auth-brand"><Logo size={30} /> Reporter Admin</div>
         <h1>Sign in</h1>
         {!askCode ? (
           <>

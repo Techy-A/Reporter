@@ -120,7 +120,7 @@ export default function Board() {
                     <tr key={r.id} className={r.needs_attention ? "row-attention" : ""} onClick={() => setOpen(r.id)}>
                       <td>
                         <button className="link-btn strong" onClick={(e) => { e.stopPropagation(); setOpen(r.id); }}>{r.name}</button>
-                        <div className="small muted num">{r.phone_masked}</div>
+                        <div className="small muted num nowrap">{r.phone_masked}</div>
                       </td>
                       <td className="small">{rd ? <>{rd.role_title}<div className="muted">{rd.round_name}</div></> : ""}</td>
                       <td><StatusPill status={r.status} /></td>

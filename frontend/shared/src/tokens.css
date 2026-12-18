@@ -1,29 +1,31 @@
 /* Reporter design tokens — shared by the admin and employee portals.
-   Indigo ink + saffron (actions only) on cool paper. Fonts are bundled, never fetched from a CDN. */
+   Warm blue ink on beige paper; one warm-blue accent for actions, a hint of orange for highlights. Fonts are bundled, never fetched from a CDN.
+   Every text/background pair below is >= 4.5:1 in light and dark. */
 @import "@fontsource/young-serif/400.css";
 @import "@fontsource-variable/figtree/index.css";
 @import "@fontsource-variable/jetbrains-mono/index.css";
 
 :root {
-  --ink: #1e2a5a;
-  --ink-2: #2e3c78;
-  --ink-soft: #e7eaf6;
-  --saffron: #e8a33d;
-  --saffron-deep: #c9831c;
-  --on-saffron: #2b1c00;
-  --paper: #f6f7fb;
-  --surface: #ffffff;
-  --line: #dde1ec;
-  --text: #161b2e;
-  --slate: #5b6478;
+  --ink: #1f3a6b;        /* deep warm blue: headings, nav band */
+  --ink-2: #2f5596;      /* links, info */
+  --ink-soft: #e4e6ee;
+  --action: #3a62b0;     /* the one accent: primary buttons, focus, active tab */
+  --action-deep: #2f5596;
+  --on-action: #ffffff;
+  --spark: #d9772b;      /* a hint of orange: highlights only (logo fold, today, needs-action dot), never text or buttons */
+  --paper: #f3ece0;      /* beige page */
+  --surface: #fffcf6;    /* warm white cards */
+  --line: #e2d8c6;
+  --text: #1e2433;
+  --slate: #665d50;      /* warm grey secondary text */
   /* Status colours: all >= 4.5:1 on white and on their soft tint (checked with design/kit/scripts/contrast.py). */
   --ok: #1f6e50;
-  --ok-soft: #e3f3ec;
+  --ok-soft: #e3f0e6;
   --warn: #8a5300;
-  --warn-soft: #fbefdc;
+  --warn-soft: #f6e6cc;
   --bad: #a5322c;
-  --bad-soft: #f9e4e2;
-  --info: var(--ink-2); /* one accent family: info reuses the indigo, no second blue */
+  --bad-soft: #f6e0dc;
+  --info: var(--ink-2); /* one accent family: info reuses the warm blue */
   --info-soft: var(--ink-soft);
 
   --font-display: "Young Serif", Georgia, serif;
@@ -40,46 +42,56 @@
   --dur-fast: 120ms;
   --dur: 200ms;
   --ease: cubic-bezier(.2, .7, .2, 1);
-  --shadow: 0 1px 2px rgb(22 27 46 / 6%), 0 4px 16px rgb(22 27 46 / 5%);
-  --focus: 0 0 0 3px rgb(232 163 61 / 55%);
+  --shadow: 0 1px 2px rgb(60 45 25 / 7%), 0 4px 16px rgb(60 45 25 / 6%);
+  --focus: 0 0 0 3px rgb(58 98 176 / 45%);
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ink: #b6c3ff;
-    --ink-2: #93a4f5;
-    --ink-soft: #222a4a;
-    --paper: #0f1426;
-    --surface: #161c33;
-    --line: #2a3253;
-    --text: #e8ebf5;
-    --slate: #9aa3bd;
+    --ink: #b4c8f2;
+    --ink-2: #93b1ec;
+    --ink-soft: #2a2f3d;
+    --action: #86a8ee;
+    --action-deep: #a9c2f4;
+    --on-action: #14213d;
+    --spark: #e8893f;
+    --paper: #191612;
+    --surface: #221e19;
+    --line: #3a332a;
+    --text: #efe7da;
+    --slate: #b3a896;
     --ok: #7fd8b0;
     --warn: #f3bd66;
     --bad: #ff9a91;
-    --ok-soft: #173a2e;
-    --warn-soft: #3d2c10;
-    --bad-soft: #42201e;
+    --ok-soft: #1d3329;
+    --warn-soft: #3a2c15;
+    --bad-soft: #40221e;
+    --focus: 0 0 0 3px rgb(134 168 238 / 50%);
     --shadow: 0 1px 2px rgb(0 0 0 / 30%);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --ink: #b6c3ff;
-  --ink-2: #93a4f5;
-  --ink-soft: #222a4a;
-  --paper: #0f1426;
-  --surface: #161c33;
-  --line: #2a3253;
-  --text: #e8ebf5;
-  --slate: #9aa3bd;
+  --ink: #b4c8f2;
+  --ink-2: #93b1ec;
+  --ink-soft: #2a2f3d;
+  --action: #86a8ee;
+  --action-deep: #a9c2f4;
+  --on-action: #14213d;
+    --spark: #e8893f;
+  --paper: #191612;
+  --surface: #221e19;
+  --line: #3a332a;
+  --text: #efe7da;
+  --slate: #b3a896;
   --ok: #7fd8b0;
   --warn: #f3bd66;
   --bad: #ff9a91;
-  --ok-soft: #173a2e;
-  --warn-soft: #3d2c10;
-  --bad-soft: #42201e;
+  --ok-soft: #1d3329;
+  --warn-soft: #3a2c15;
+  --bad-soft: #40221e;
+  --focus: 0 0 0 3px rgb(134 168 238 / 50%);
   color-scheme: dark;
 }
 
@@ -116,8 +128,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .btn:hover { border-color: var(--slate); }
 .btn:disabled { opacity: .55; cursor: not-allowed; }
-.btn-primary { background: var(--saffron); border-color: var(--saffron); color: var(--on-saffron); }
-.btn-primary:hover { background: var(--saffron-deep); border-color: var(--saffron-deep); }
+.btn-primary { background: var(--action); border-color: var(--action); color: var(--on-action); }
+.btn-primary:hover { background: var(--action-deep); border-color: var(--action-deep); }
 .btn-ghost { background: transparent; border-color: transparent; color: var(--ink-2); }
 .btn-ghost:hover { background: var(--ink-soft); border-color: transparent; }
 .btn-danger { color: var(--bad); }
@@ -129,8 +141,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
   width: 100%; min-height: 40px; padding: 8px 12px;
   border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface);
 }
-.input:focus { border-color: var(--saffron); }
+.input:focus { border-color: var(--action); }
 .hint { font-size: 12.5px; color: var(--slate); }
+input[type="file"].input { padding: 5px 8px; font-size: 14px; color: var(--slate); }
+input[type="file"]::file-selector-button {
+  font: inherit; font-weight: 600; color: var(--text); margin-right: 10px; cursor: pointer;
+  min-height: 28px; padding: 0 12px; border-radius: var(--r-xs); border: 1px solid var(--line); background: var(--paper);
+}
+input[type="file"]::file-selector-button:hover { border-color: var(--slate); }
 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); } /* flat: only floating things get a shadow */
 

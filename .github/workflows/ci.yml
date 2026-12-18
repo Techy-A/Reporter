@@ -20,6 +20,49 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: python -m pytest -q
 
+  postgres:
+    # Same Postgres as production: run the migration (roles + row-level security), the test suite,
+    # and a check that each app works under its own restricted database role.
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: peoplepilot
+          POSTGRES_USER: pp_owner
+          POSTGRES_PASSWORD: ci-owner
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U pp_owner" --health-interval 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      PP_ENV: test
+      PP_ADMIN_JWT_KEY: ci-admin-key-ci-admin-key-ci-admin-key-0000
+      PP_PORTAL_JWT_KEY: ci-portal-key-ci-portal-key-ci-portal-key-00
+      PP_DATA_KEY: 0Ut3PoZ5j2oYxk6ZqRlRk5qNw1g0g2u1Yv8rB3aQZ0w=
+      PP_HMAC_KEY: ci-hmac-key-ci-hmac-key-ci-hmac-key-ci-hmac-00
+      PP_SETUP_TOKEN: setup-token-for-tests
+      PP_DATABASE_URL: postgresql+psycopg://pp_owner:ci-owner@localhost:5432/peoplepilot
+      PP_ADMIN_DATABASE_URL: postgresql+psycopg://pp_admin:ci-admin@localhost:5432/peoplepilot
+      PP_PORTAL_DATABASE_URL: postgresql+psycopg://pp_portal:ci-portal@localhost:5432/peoplepilot
+      PP_BOT_DATABASE_URL: postgresql+psycopg://pp_bot:ci-bot@localhost:5432/peoplepilot
+      PP_WORKER_DATABASE_URL: postgresql+psycopg://pp_worker:ci-worker@localhost:5432/peoplepilot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - run: python -m peoplepilot.migrate
+      - run: python -m tests.pg_roles_smoke
+      - run: psql postgresql://pp_owner:ci-owner@localhost:5432/peoplepilot -c "CREATE DATABASE pp_test"
+      - run: python -m pytest -q
+        env:
+          PP_TEST_DATABASE_URL: postgresql+psycopg://pp_owner:ci-owner@localhost:5432/pp_test
+
   frontend:
     runs-on: ubuntu-latest
     defaults:

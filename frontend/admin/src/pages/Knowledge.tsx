@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { api, errorText, fmtDayTime, parseUtc } from "@pp/shared";
+import { api, errorText, fmtDate, fmtDayTime, parseUtc } from "@pp/shared";
 import AnswerView from "../components/AnswerView";
 import type { AskResult, EvalCase, Faq, Policy } from "../types";
 import { useLoad } from "../useLoad";
@@ -70,7 +70,7 @@ function Policies() {
                   <div className="small muted mono">v{p.version} · {p.source_name}</div>
                 </td>
                 <td className="small">{audience(p)}</td>
-                <td className="small num">{p.effective_from}</td>
+                <td className="small num nowrap">{fmtDate(p.effective_from)}</td>
                 <td className="small num">{p.clause_count}{p.embedded > 0 && <span className="muted"> · {p.embedded} embedded</span>}</td>
                 <td><span className={`pill ${STATUS[p.status][1]}`}>{STATUS[p.status][0]}</span></td>
                 <td className="right nowrap">
@@ -248,7 +248,7 @@ function Leave() {
         <dl className="facts">
           <div><dt>People</dt><dd className="num">{sum.data.employees}</dd></div>
           <div><dt>Rows</dt><dd className="num">{sum.data.rows}</dd></div>
-          <div><dt>Latest “as of”</dt><dd className="num">{sum.data.latest_as_of ?? "Nothing uploaded"}</dd></div>
+          <div><dt>Latest “as of”</dt><dd className="num">{sum.data.latest_as_of ? fmtDate(sum.data.latest_as_of) : "Nothing uploaded"}</dd></div>
         </dl>
       )}
       <CsvButton path="/api/leave-balances/csv" label="Upload leave CSV" template={LEAVE_TEMPLATE}

@@ -33,9 +33,14 @@ APP_SECRET = "wa-app-secret"
 
 @pytest.fixture(autouse=True)
 def fresh_db(tmp_path, monkeypatch):
-    monkeypatch.setenv("PP_DATABASE_URL", f"sqlite:///{tmp_path / 'test.db'}")
+    # Set PP_TEST_DATABASE_URL to an empty throwaway Postgres database to run the suite on Postgres.
+    pg = os.environ.get("PP_TEST_DATABASE_URL")
+    monkeypatch.setenv("PP_DATABASE_URL", pg or f"sqlite:///{tmp_path / 'test.db'}")
     get_settings.cache_clear()
     db.reset_engine()
+    if pg:
+        from peoplepilot import models  # noqa: F401
+        db.Base.metadata.drop_all(db.get_engine())
     db.init_db()
     for lim in (ratelimit.admin_login_limiter, ratelimit.portal_code_limiter, ratelimit.webhook_limiter):
         lim.reset()

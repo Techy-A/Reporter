@@ -1,5 +1,5 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
-import { api } from "@pp/shared";
+import { api, Logo } from "@pp/shared";
 import { useAuth, useMe } from "./auth";
 
 const NAV = [
@@ -26,7 +26,7 @@ export default function Shell() {
     <div className="shell">
       <aside className="rail-nav">
         <div className="brand">
-          <span className="brand-mark" aria-hidden>R</span>
+          <Logo size={34} />
           <div>
             <div className="brand-name">Reporter</div>
             <div className="brand-tag">Admin</div>

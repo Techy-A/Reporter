@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import QRCode from "qrcode";
-import { api, errorText } from "@pp/shared";
+import { api, errorText, Logo } from "@pp/shared";
 import { useAuth } from "../auth";
 
 export default function TwoFactor() {
@@ -43,8 +43,8 @@ export default function TwoFactor() {
   return (
     <div className="auth-wrap">
       <form className="auth-card card" onSubmit={submit}>
-        <div className="auth-brand"><span className="brand-mark">R</span> Reporter Admin</div>
-        <h1>Turn on two-factor sign-in</h1>
+        <div className="auth-brand"><Logo size={30} /> Reporter Admin</div>
+        <h1>Turn on <span className="nowrap">two-factor</span> <span className="nowrap">sign-in</span></h1>
         <p className="muted">
           Admins can see candidate data, so every admin account needs a second step. Use any free
           authenticator app (Google Authenticator, Microsoft Authenticator, Aegis).

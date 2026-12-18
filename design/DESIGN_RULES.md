@@ -18,14 +18,20 @@ it as the review checklist afterwards.
 
 | Role | Value | Rule |
 |---|---|---|
-| Ink | `#1e2a5a` | Headings, primary surfaces, the "attended" action |
-| Saffron | `#e8a33d` | **Actions only** (primary buttons, focus ring, active tab). One accent. |
-| Paper / surface | `#f6f7fb` / `#fff` | Off-white page, white cards. Never `#000` on `#fff`. |
+| Ink (deep warm blue) | `#1f3a6b` | Headings, the admin nav band, the "attended" action |
+| Action (warm blue) | `#3a62b0` | **Actions only** (primary buttons, focus ring, active tab). One accent. |
+| Spark (orange) | `#d9772b` | A hint only: logo fold, today marker, "needs your action" dot, nav highlights. Never text on beige, never a button. |
+| Paper / surface | `#f3ece0` / `#fffcf6` | Beige page, warm-white cards. Never `#000` on `#fff`. |
 | Status | ok / warn / bad / info | Always with a word or icon, never colour alone |
 | Radius | `--r-xs 6` · `--r-sm 8` · `--r 12` · `--r-lg 16` · pill | Only these. Nested: inner radius ≈ outer minus padding, floor `--r-xs`. |
 | Type | Young Serif (display), Figtree (UI), JetBrains Mono (codes) | Page title ≥ 2.5× body. Mono **only** for codes, IDs, versions, sign-in codes. |
 | Numbers | `.num` (tabular figures) | Times, dates, counts, KPIs, money |
 | Motion | `--dur-fast 120ms`, `--dur 200ms`, `--ease` | Only for feedback (new message, sent, saved). Reduced motion turns it off. |
+
+## Logo
+
+`frontend/shared/src/Logo.tsx` (and `public/icon.svg` in each app): a beige page with a folded corner whose
+lower edge becomes a speech bubble, three record lines inside, on a warm-blue tile. Use the component, never a letter in a box.
 
 ## Never ship
 
@@ -66,7 +72,7 @@ occasional dropdowns. Revisit if we add a component library with a tested listbo
 
 `taste_audit` counts 7 to 9 hues on screens that show statuses (Booked, Confirmed, Needs recruiter,
 No-show, Draft, Active). Those colours carry information, always next to a word, so they stay. Everything
-decorative uses the one accent (saffron) and the indigo family; "info" reuses indigo rather than a second blue.
+decorative uses the one accent and the warm-blue family; "info" reuses the ink blue rather than a second blue.
 
 ## Running the checks (ux-ui-agent-skills 2.10.0, installed in `design/kit/`)
 

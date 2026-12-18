@@ -78,6 +78,7 @@ export default function People() {
                    hint="Columns: name, email, location, grade, employment_type, interviewer (yes/no). Existing emails are updated."
                    onDone={() => void people.reload()} />
         {err && <div className="notice notice-bad">{err}</div>}
+        <div className="table-scroll">
         <table className="table">
           <thead><tr><th>Name</th><th>Email</th><th>Location · grade · type</th><th>Role</th><th>Status</th><th /></tr></thead>
           <tbody>
@@ -113,6 +114,7 @@ export default function People() {
             {people.data?.length === 0 && <tr><td colSpan={6} className="muted">No one yet. Add people or import a CSV.</td></tr>}
           </tbody>
         </table>
+        </div>
       </section>
 
       {me.role === "owner" && <AdminUsers />}
@@ -140,16 +142,19 @@ function AdminUsers() {
     <section className="card pad">
       <h2>Admin portal access</h2>
       <p className="muted small">Recruiters can manage rounds and candidates. Only owners can change settings and see the activity log.</p>
-      <form className="inline-form" onSubmit={add}>
-        <input className="input" type="email" required placeholder="Email" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} aria-label="Email" />
-        <input className="input" type="password" required minLength={12} placeholder="Temporary password (12+ characters)" value={f.password}
-               onChange={(e) => setF({ ...f, password: e.target.value })} aria-label="Temporary password" autoComplete="new-password" />
-        {/* ds-allow-native-select: native is the better phone control; see design/DESIGN_RULES.md */}
-        <select className="input" value={f.role} onChange={(e) => setF({ ...f, role: e.target.value })} aria-label="Role">
-          <option value="recruiter">Recruiter</option>
-          <option value="owner">Owner</option>
-        </select>
-        <button className="btn">Add admin</button>
+      <form className="form-grid" onSubmit={add}>
+        <label className="field"><span>Work email</span>
+          <input className="input" type="email" required value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} /></label>
+        <label className="field"><span>Temporary password</span>
+          <input className="input" type="password" required minLength={12} placeholder="12+ characters" value={f.password}
+                 onChange={(e) => setF({ ...f, password: e.target.value })} autoComplete="new-password" /></label>
+        <label className="field"><span>Role</span>
+          {/* ds-allow-native-select: native is the better phone control; see design/DESIGN_RULES.md */}
+          <select className="input" value={f.role} onChange={(e) => setF({ ...f, role: e.target.value })}>
+            <option value="recruiter">Recruiter</option>
+            <option value="owner">Owner</option>
+          </select></label>
+        <div className="form-actions"><button className="btn">Add admin</button></div>
       </form>
       {msg && <div className={`notice ${msg.ok ? "notice-ok" : "notice-bad"}`}>{msg.text}</div>}
     </section>

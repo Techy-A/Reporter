@@ -146,12 +146,14 @@ function TelegramForm({ onDone }: { onDone: () => void }) {
         Create a bot by messaging <span className="mono">@BotFather</span> in Telegram, then paste its token here.
         Candidates open a link you share and book from there.
       </p>
-      <form className="inline-form" onSubmit={save}>
-        <input className="input mono" required placeholder="Bot token" value={f.bot_token}
-               onChange={(e) => setF({ ...f, bot_token: e.target.value })} aria-label="Bot token" autoComplete="off" />
-        <input className="input" required placeholder="Bot username (without @)" value={f.bot_username}
-               onChange={(e) => setF({ ...f, bot_username: e.target.value.replace(/^@/, "") })} aria-label="Bot username" />
-        <button className="btn btn-primary">Save</button>
+      <form className="form-grid" onSubmit={save}>
+        <label className="field span-2"><span>Bot token</span>
+          <input className="input mono" required value={f.bot_token}
+                 onChange={(e) => setF({ ...f, bot_token: e.target.value })} autoComplete="off" /></label>
+        <label className="field"><span>Bot username</span>
+          <input className="input" required placeholder="without the @" value={f.bot_username}
+                 onChange={(e) => setF({ ...f, bot_username: e.target.value.replace(/^@/, "") })} /></label>
+        <div className="form-actions"><button className="btn btn-primary">Save Telegram bot</button></div>
       </form>
       {err && <div className="notice notice-bad">{err}</div>}
       {out?.webhook_secret && (
@@ -201,7 +203,7 @@ function WhatsAppForm({ onDone }: { onDone: () => void }) {
               <input className="input mono" required value={f[k]} onChange={(e) => setF({ ...f, [k]: e.target.value })} autoComplete="off" />
             </label>
           ))}
-          <div className="span-all"><button className="btn btn-primary">Save</button></div>
+          <div className="span-all"><button className="btn btn-primary">Save WhatsApp</button></div>
         </form>
       )}
       {msg && <div className={`notice ${msg.ok ? "notice-ok" : "notice-bad"}`}>{msg.text}</div>}

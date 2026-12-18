@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { api, errorText } from "@pp/shared";
+import { api, errorText, Logo } from "@pp/shared";
 
 const RESEND_AFTER = 30;
 
@@ -54,7 +54,7 @@ export default function SignIn({ onSignedIn }: { onSignedIn: () => Promise<void>
     <div className="p-auth">
       <div className="p-auth-card">
         <div className="p-brand">
-          <span className="p-mark" aria-hidden>R</span>
+          <Logo size={32} />
           <span className="p-brand-name">Reporter</span>
           <span className="p-realm">Employee portal</span>
         </div>

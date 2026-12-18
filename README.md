@@ -101,12 +101,18 @@ ollama pull nomic-embed-text
 Add the `PP_LLM_*` and `PP_EMBED_*` lines from [backend/README.md](backend/README.md) to `.env`, then run
 **Try & check** in the admin portal to score the assistant.
 
+## Deploy (free)
+
+Run it on a free Oracle Cloud server with HTTPS, a free DuckDNS address, and the admin portal kept private
+through Tailscale. Step by step: [deploy/DEPLOY.md](deploy/DEPLOY.md).
+
 ## Repository layout
 
 | Path | What is in it |
 |---|---|
 | `backend/` | FastAPI apps, scheduling engine, Ask HR pipeline, tests, Docker files, [SECURITY.md](backend/SECURITY.md) |
 | `frontend/` | React and Vite apps: `admin`, `portal`, and `shared` (design tokens, API client) |
+| `deploy/` | Free deployment: Caddy web server, front-end image, server setup and `.env` generator, [DEPLOY.md](deploy/DEPLOY.md) |
 | `design/` | [DESIGN_RULES.md](design/DESIGN_RULES.md), the vendored UX check kit, and a screenshot harness |
 | `council/`, `reports/`, `research_notes/` | Early research: security, engineering, strategy and HR-buyer reviews |
 
@@ -119,18 +125,19 @@ that file.
 
 ## Status
 
-Tested: 81 backend tests on SQLite, five of five Ask HR checks, the employee and admin flows in a browser, and
+Tested: 81 backend tests on SQLite and on Postgres, the Postgres roles and row-level security (each app under its own
+restricted role), five of five Ask HR checks, the employee and admin flows in a browser, and
 the design checks on eight screens.
 
 Not tested yet:
 - A real AI model (the AI paths ran against a scripted fake).
-- Postgres, row-level security and `docker compose`.
+- `docker compose` and the Caddy web server on a real server.
 - The live WhatsApp and Telegram APIs.
 
 Built but untried on real infrastructure: emailed sign-in codes (SMTP), GitHub Actions CI (`.github/workflows/ci.yml`),
 Alembic migrations (`backend/alembic`), and `python -m peoplepilot.backup`.
 
-Not built yet: hosting, request forms, Telegram Ask HR, and calendar sync.
+Not built yet: request forms, Telegram Ask HR, and calendar sync.
 
 ## Security
 

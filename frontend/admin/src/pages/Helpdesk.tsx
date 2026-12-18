@@ -5,6 +5,7 @@ import { useLoad } from "../useLoad";
 
 const KIND = { question: "Question", talk_to_hr: "Talk to HR", sensitive: "Private contact" } as const;
 const STATUS = { open: "pill-warn", answered: "pill-info", closed: "" } as const;
+const STATUS_LABEL = { open: "Open", answered: "Answered", closed: "Closed" } as const;
 type Tab = "open" | "answered" | "closed" | "all";
 
 export default function Helpdesk() {
@@ -63,7 +64,7 @@ export default function Helpdesk() {
               <li key={t.id}>
                 <button className={`ticket-row${openId === t.id ? " is-on" : ""}`} onClick={() => setOpenId(t.id)}>
                   <span className="strong">{t.employee_name}</span>
-                  <span className={`pill ${STATUS[t.status]}`}>{t.status}</span>
+                  <span className={`pill ${STATUS[t.status]}`}>{STATUS_LABEL[t.status]}</span>
                   <span className="small muted">{KIND[t.kind]}{t.sensitive && " · owner only"}</span>
                   <span className="small muted right">{relative(parseUtc(t.updated_at))}</span>
                 </button>

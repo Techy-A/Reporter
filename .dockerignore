@@ -1,0 +1,10 @@
+# Only the web image is built from the repository root; keep its context small and secret-free.
+*
+!frontend/
+!deploy/Caddyfile
+**/node_modules
+**/dist
+**/dist-demo
+**/.env*
+!frontend/admin/.env.demo
+!frontend/portal/.env.demo

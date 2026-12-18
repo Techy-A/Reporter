@@ -194,6 +194,9 @@ class AuditEvent(Base):
     """Append-only, metadata only. Never put message content or PII here."""
 
     __tablename__ = "audit_events"
+    # The employee portal may only INSERT audit rows (no SELECT), so don't ask Postgres to
+    # return the new id: INSERT ... RETURNING needs SELECT on the table.
+    __table_args__ = {"implicit_returning": False}
     id: Mapped[int] = mapped_column(primary_key=True)
     tenant_id: Mapped[int] = mapped_column(ForeignKey("tenants.id"), index=True)
     actor_type: Mapped[str] = mapped_column(String(20))  # admin | employee | candidate | system

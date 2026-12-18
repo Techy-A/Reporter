@@ -16,6 +16,9 @@ export const fmtDay = (d: Date) => dayFmt.format(d);
 export const fmtTime = (d: Date) => timeFmt.format(d);
 export const fmtDayTime = (d: Date) => `${dayFmt.format(d)}, ${timeFmt.format(d)}`;
 export const dayKey = (d: Date) => keyFmt.format(d);
+const dateFmt = new Intl.DateTimeFormat("en-IN", { timeZone: "UTC", day: "numeric", month: "short", year: "numeric" });
+/** A calendar date with no time ("2026-01-01") as "1 Jan 2026". */
+export const fmtDate = (ymd: string) => (/^\d{4}-\d{2}-\d{2}$/.test(ymd) ? dateFmt.format(new Date(ymd + "T00:00:00Z")) : ymd);
 /** Hours since local midnight, e.g. 14.5 for 14:30 IST. */
 export const localHour = (d: Date) => Number(hourFmt.format(d)) % 24 + Number(minFmt.format(d)) / 60;
 

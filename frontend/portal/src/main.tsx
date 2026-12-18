@@ -1,7 +1,7 @@
 import { StrictMode, useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Navigate, NavLink, Route, Routes } from "react-router-dom";
-import { api, ErrorBoundary } from "@pp/shared";
+import { api, ErrorBoundary, Logo } from "@pp/shared";
 import "@pp/shared/src/tokens.css";
 import "./portal.css";
 import SignIn from "./pages/SignIn";
@@ -45,7 +45,7 @@ function App() {
     <div className="p-shell">
       <header className="p-top">
         <div className="p-brand">
-          <span className="p-mark" aria-hidden>R</span>
+          <Logo size={32} />
           <span className="p-brand-name">Reporter</span>
           <span className="p-org">{me.organisation}</span>
         </div>

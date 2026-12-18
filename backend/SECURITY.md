@@ -39,7 +39,7 @@ Tests in `tests/test_portal_separation.py` prove a token from one portal is reje
 ## 4. Known gaps (Phase 1)
 - The rate limiter is in-process. Use Redis or Postgres if you run multiple replicas.
 - Email login codes depend on your mailbox security. SSO (Google/Microsoft) for the employee portal is planned.
-- The Postgres RLS/roles script and the Docker deployment haven't been run in CI yet.
+- CI runs the Postgres roles/RLS migration, the test suite on Postgres, and a per-role smoke test (`tests/pg_roles_smoke.py`). The full Docker deployment (`deploy/DEPLOY.md`) is not run in CI.
 
 ## Reporting a vulnerability
 Please email the maintainer privately rather than opening a public issue.

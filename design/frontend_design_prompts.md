@@ -84,7 +84,8 @@ If you already have a design, prepend: *"Match the attached design's colours, ty
 > The recruiter's main screen.
 > - **Top bar:** "Upload candidates (CSV)" button, a "New interview round" button, and a filter by role/round/interviewer.
 > - **KPI strip:** Invited · Booked · Booked with zero recruiter touch (%) · Reminders sent · No-shows this week · Needs attention.
-> - **Main table, one row per candidate:** name, role, round, interviewer, status pill (Invited, Booked, Rescheduled, Confirmed, Can't make it, No-show, Needs recruiter), slot date/time, channel icon (WhatsApp/Telegram), last message, and actions (View chat, Reschedule manually, Mark attended).
+> - **Week slot rail** under the KPI strip (the screen's signature element): seven day columns (today first, Sunday greyed as "Off"), hours 09–19 down the side, and each booked interview as a small coloured block at its time showing the time and first name. Interviews at the same time sit side by side. Clicking a block opens the candidate drawer.
+> - **Main table, one row per candidate:** name, role, round, interviewer, status pill (Invited, Booked, Rescheduled, Confirmed, Can't make it, No-show, Needs recruiter), slot date/time, channel icon (Telegram / WhatsApp / Simulator), masked phone (+91 ••••••1234), last message, and actions (View chat, Reschedule manually, Mark attended).
 > - **"Needs attention" right panel:** candidates whose free-text reply the bot couldn't handle, with the message shown and quick replies.
 >
 > No AI-generated scores of candidates anywhere.
@@ -92,8 +93,8 @@ If you already have a design, prepend: *"Match the attached design's colours, ty
 ## 3. New interview round + CSV upload
 
 > A modal or page to create a round: role, interviewer(s) (searchable), duration, mode (in-person address / video link pasted by the recruiter), slot window (date range + daily hours), buffer between interviews, and max slots offered (default 3).
-> CSV upload step: drag-and-drop, column mapper (name, phone, email, role), validation preview with errors highlighted (invalid Indian mobile numbers, duplicates), and a WhatsApp opt-in consent checkbox per row with explanatory text.
-> Final step: preview of the WhatsApp invite template exactly as the candidate will see it.
+> CSV upload step: drag-and-drop, columns `name, phone, consent` (optional `email, channel`), validation preview with errors highlighted (invalid Indian mobile numbers, duplicates, rows without consent), with a line explaining why consent to be messaged is needed.
+> Final step: preview of the invite exactly as the candidate will see it (simulator or Telegram link by default, WhatsApp template only if WhatsApp is connected).
 
 ## 4. Candidate WhatsApp conversation (mobile mockup)
 
@@ -105,7 +106,7 @@ If you already have a design, prepend: *"Match the attached design's colours, ty
 > 5. A free-text example: candidate types "bhaiya 2 baje ke baad ho sakta hai?". The bot replies with new slots after 2 pm as buttons.
 > 6. Fallback: "I've passed this to the recruiter, they'll reply here."
 >
-> Also show the Telegram variant side by side.
+> Also show the Telegram variant side by side, and the in-app simulator panel (the same chat inside the recruiter's candidate drawer).
 
 ## 5. Candidate conversation detail (recruiter view)
 
@@ -180,7 +181,7 @@ If you already have a design, prepend: *"Match the attached design's colours, ty
 
 ## 17. Integrations
 
-> Tiles: Keka, greytHR, Zoho People, Darwinbox, Google Workspace, Microsoft 365, Microsoft Teams, Slack, WhatsApp Business, Telegram. Each tile shows connected/not, last sync, and **exact permission scopes** ("read leave balances", "create regularisation request"). The connect modal explains that keys are stored encrypted on your server.
+> Tiles: Keka, greytHR, Zoho People, Darwinbox, Google Workspace, Microsoft 365, Microsoft Teams, Slack, Telegram, WhatsApp (optional). Each tile shows connected/not, last sync, and **exact permission scopes** ("read leave balances", "create regularisation request"). The connect modal explains that keys are stored encrypted on your server.
 
 ## 18. My data (employee)
 
@@ -193,9 +194,9 @@ If you already have a design, prepend: *"Match the attached design's colours, ty
 2. Phase 2: **8 → 9 → 10 → 12 → 11 → 13 → 14**, then 15–18.
 
 ## Hand-off checklist (design → code)
-- Export design tokens (colours, type scale, radii, spacing) from Figma as CSS variables / Tailwind config.
-- Keep Lovable's React + Tailwind + shadcn/ui output. Point API calls at FastAPI:
-  - Phase 1: `/api/setup`, `/api/rounds`, `/api/candidates`, `/api/bookings`, `/api/health`, `/api/audit`
+- The real tokens already live in `frontend/shared/src/tokens.css`. Match them rather than inventing new ones.
+- Phase 1 is already built in `frontend/admin` and `frontend/portal` (Vite + React + TypeScript). Use Stitch/Lovable output as visual reference for new screens, then port into those apps. Use free tiers only. API calls go to FastAPI:
+  - Phase 1 (built): `/api/setup`, `/api/auth/*`, `/api/employees`, `/api/rounds`, `/api/candidates`, `/api/kpis`, `/api/settings/*`, `/api/audit`, `/api/health`; employee portal `/api/me/interviews`
   - Phase 2: `/api/chat`, `/api/policies`, `/api/faq`, `/api/letters`, `/api/tickets`, `/api/broadcasts`
 - The front end never decides permissions. Every check is server-side (safety nets 0, 1 and 3 in `council/VERDICT.md`).
 - Button payloads carry a single-use nonce from the server; never build actions client-side.

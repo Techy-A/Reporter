@@ -19,7 +19,7 @@ import jwt
 from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from pydantic import BaseModel, ConfigDict, EmailStr, Field
 from sqlalchemy import select
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, load_only
 
 from ...audit import audit
 from ...config import get_settings
@@ -168,9 +168,16 @@ def me(session: Session = Depends(get_session), emp: Employee = Depends(current_
                  is_interviewer=emp.is_interviewer)
 
 
+PORTAL_CANDIDATE_COLUMNS = (Candidate.id, Candidate.tenant_id, Candidate.round_id, Candidate.name, Candidate.status,
+                            Candidate.booked_start, Candidate.interviewer_id, Candidate.outcome, Candidate.fsm_state)
+
+
 def _my_interviews_query(emp: Employee):
     # Identity from the session only: tenant AND interviewer are both pinned.
+    # Load only the candidate columns the portal's database role may read (see postgres_rls.sql):
+    # never phone numbers, emails or chat ids.
     return (select(Candidate, Round).join(Round, Round.id == Candidate.round_id)
+            .options(load_only(*PORTAL_CANDIDATE_COLUMNS))
             .where(Candidate.tenant_id == emp.tenant_id, Candidate.interviewer_id == emp.id,
                    Candidate.booked_start.is_not(None)))
 

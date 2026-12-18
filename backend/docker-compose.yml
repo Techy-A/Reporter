@@ -1,13 +1,15 @@
-# Reporter self-hosted stack. Three separate app processes + worker + Postgres.
+# Reporter self-hosted stack: Postgres, three separate app processes, a worker, and the
+# Caddy web server that serves both portals over HTTPS. Step-by-step guide: deploy/DEPLOY.md.
 #
-#   admin     -> Admin portal API      (bind to localhost / VPN only, never the public internet)
-#   portal    -> Employee portal API   (public, behind your HTTPS reverse proxy)
-#   webhooks  -> WhatsApp/Telegram     (public, behind your HTTPS reverse proxy)
+#   web       -> Caddy. Public: employee portal + webhooks on https://PORTAL_DOMAIN.
+#                Admin portal on 127.0.0.1:8080 only, reached through Tailscale.
+#   admin     -> Admin portal API      (no published port; only Caddy reaches it)
+#   portal    -> Employee portal API   (no published port; only Caddy reaches it)
+#   webhooks  -> WhatsApp/Telegram     (no published port; only Caddy reaches it)
 #   worker    -> reminders + retention purge
 #
-# 1. cp .env.example .env and fill in every secret (see the generator commands in .env.example)
-# 2. docker compose up -d
-# 3. Put an HTTPS reverse proxy (Caddy / nginx) in front of portal and webhooks.
+# 1. python3 deploy/make_env.py   (writes backend/.env with fresh secrets)
+# 2. docker compose up -d --build
 
 x-app: &app
   build: .
@@ -48,26 +50,23 @@ services:
 
   admin:
     <<: *app
-    command: uvicorn peoplepilot.apps.admin.main:app --host 0.0.0.0 --port 8001 --proxy-headers --forwarded-allow-ips=127.0.0.1
+    command: uvicorn peoplepilot.apps.admin.main:app --host 0.0.0.0 --port 8001 --proxy-headers --forwarded-allow-ips=172.28.0.10
     environment:
       PP_DATABASE_URL: ${PP_ADMIN_DATABASE_URL:?set PP_ADMIN_DATABASE_URL}
-    ports: ["127.0.0.1:8001:8001"]   # localhost only; reach it over VPN/SSH tunnel
     networks: [internal]
 
   portal:
     <<: *app
-    command: uvicorn peoplepilot.apps.portal.main:app --host 0.0.0.0 --port 8002 --proxy-headers --forwarded-allow-ips=127.0.0.1
+    command: uvicorn peoplepilot.apps.portal.main:app --host 0.0.0.0 --port 8002 --proxy-headers --forwarded-allow-ips=172.28.0.10
     environment:
       PP_DATABASE_URL: ${PP_PORTAL_DATABASE_URL:?set PP_PORTAL_DATABASE_URL}
-    ports: ["127.0.0.1:8002:8002"]   # expose through your HTTPS reverse proxy
     networks: [internal]
 
   webhooks:
     <<: *app
-    command: uvicorn peoplepilot.apps.webhooks.main:app --host 0.0.0.0 --port 8003 --proxy-headers --forwarded-allow-ips=127.0.0.1
+    command: uvicorn peoplepilot.apps.webhooks.main:app --host 0.0.0.0 --port 8003 --proxy-headers --forwarded-allow-ips=172.28.0.10
     environment:
       PP_DATABASE_URL: ${PP_BOT_DATABASE_URL:?set PP_BOT_DATABASE_URL}
-    ports: ["127.0.0.1:8003:8003"]   # expose through your HTTPS reverse proxy
     networks: [internal]
 
   worker:
@@ -77,8 +76,31 @@ services:
       PP_DATABASE_URL: ${PP_WORKER_DATABASE_URL:?set PP_WORKER_DATABASE_URL}
     networks: [internal]
 
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/web.Dockerfile
+    restart: unless-stopped
+    environment:
+      PORTAL_DOMAIN: ${PORTAL_DOMAIN:?set PORTAL_DOMAIN in .env}
+      ACME_EMAIL: ${ACME_EMAIL:?set ACME_EMAIL in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "127.0.0.1:8080:8080"   # admin portal: localhost only, published to your devices by Tailscale
+    volumes: [caddy_data:/data, caddy_config:/config]
+    depends_on: [admin, portal, webhooks]
+    networks:
+      internal:
+        ipv4_address: 172.28.0.10   # the apps trust X-Forwarded-For only from this address
+
 networks:
   internal:
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
 
 volumes:
   pgdata:
+  caddy_data:
+  caddy_config:
