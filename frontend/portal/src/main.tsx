@@ -1,6 +1,6 @@
 import { StrictMode, useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter, Navigate, NavLink, Route, Routes } from "react-router-dom";
+import { BrowserRouter, MemoryRouter, Navigate, NavLink, Route, Routes } from "react-router-dom";
 import { api, ErrorBoundary, Logo } from "@pp/shared";
 import "@pp/shared/src/tokens.css";
 import "./portal.css";
@@ -82,12 +82,20 @@ function TabIcon({ d }: { d: string }) {
   );
 }
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <ErrorBoundary>
-      <BrowserRouter>
-        <App />
-      </BrowserRouter>
-    </ErrorBoundary>
-  </StrictMode>,
-);
+// The static demo (npm run build:demo) has no server and may be served from any path.
+const Router = import.meta.env.VITE_DEMO ? MemoryRouter : BrowserRouter;
+
+async function boot() {
+  if (import.meta.env.VITE_DEMO) (await import("./demo")).startDemo();
+  createRoot(document.getElementById("root")!).render(
+    <StrictMode>
+      <ErrorBoundary>
+        <Router>
+          <App />
+        </Router>
+      </ErrorBoundary>
+    </StrictMode>,
+  );
+}
+
+void boot();

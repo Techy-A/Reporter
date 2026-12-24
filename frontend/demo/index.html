@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reporter demo</title>
+    <meta name="claude:search" content="Reporter HR assistant demo with sample data: admin console and employee portal" />
+    <style>
+      :root { --ink:#1f3a6b; --spark:#d9772b; --paper:#f3ece0; --surface:#fffcf6; --line:#e2d8c6; --text:#1e2433; --slate:#665d50; color-scheme: light dark; }
+      @media (prefers-color-scheme: dark) { :root { --ink:#b4c8f2; --spark:#e8893f; --paper:#191612; --surface:#221e19; --line:#3a332a; --text:#efe7da; --slate:#b3a896; } }
+      * { box-sizing: border-box; }
+      body { margin:0; min-height:100vh; display:grid; place-items:center; background:var(--paper); color:var(--text);
+             font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 32px 20px; }
+      main { max-width: 760px; width: 100%; }
+      .mark { display:inline-block; width:22px; height:22px; vertical-align:-6px; margin-right:8px; }
+      .eyebrow { color:var(--slate); font-size:13px; letter-spacing:.06em; text-transform:uppercase; }
+      h1 { font-family: Georgia, serif; font-weight:400; font-size: clamp(30px, 5vw, 42px); line-height:1.15; margin:10px 0 12px; color:var(--ink); }
+      p.lede { color:var(--slate); margin:0 0 28px; max-width: 58ch; }
+      .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+      a.card { display:block; text-decoration:none; color:inherit; background:var(--surface); border:1px solid var(--line);
+               border-radius:16px; padding:22px; transition: border-color .15s, transform .15s; }
+      a.card:hover { border-color: var(--ink); transform: translateY(-1px); }
+      a.card:focus-visible { outline: 3px solid rgb(58 98 176 / 45%); outline-offset: 2px; }
+      .card h2 { margin:0 0 6px; font-size:19px; color:var(--ink); }
+      .card p { margin:0 0 14px; color:var(--slate); font-size:15px; }
+      .card .go { font-weight:600; color:var(--ink); }
+      .note { margin-top:24px; font-size:14px; color:var(--slate); }
+      code { font-family: ui-monospace, monospace; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="eyebrow"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f5596"/><path d="M9.5 7h9.2L24 12.3V20.5a1.5 1.5 0 0 1-1.5 1.5H14.2L9.9 25.4a.4.4 0 0 1-.65-.32V22H9.5A1.5 1.5 0 0 1 8 20.5v-12A1.5 1.5 0 0 1 9.5 7Z" fill="#f6eedf"/><path d="M18.7 7v3.8a1.5 1.5 0 0 0 1.5 1.5H24Z" fill="#e8893f"/><path d="M11.5 12.5h4.6M11.5 15.6h8.5M11.5 18.7h6.2" stroke="#1f3a6b" stroke-width="1.7" stroke-linecap="round"/></svg>Reporter · demo with sample data</div>
+      <h1>An HR assistant that books interviews and answers policy questions.</h1>
+      <p class="lede">Click through both sides with a made-up company of 8 people, 12 candidates and a week of questions.
+        Nothing here talks to a server, so changes aren't saved.</p>
+      <div class="grid">
+        <a class="card" href="admin/index.html">
+          <h2>Recruiter console</h2>
+          <p>Interview rounds, each candidate's chat, help-desk questions, policies and the answer checks.</p>
+          <span class="go">Open the console →</span>
+        </a>
+        <a class="card" href="portal/index.html">
+          <h2>Employee portal</h2>
+          <p>Ask HR anything: leave balance, policy questions, sensitive issues. Sign in with code <code>123456</code>.</p>
+          <span class="go">Open the portal →</span>
+        </a>
+      </div>
+      <p class="note">Built from the real app with <code>npm run build:demo</code>. The data comes from <code>python -m peoplepilot.demo_export</code>.</p>
+    </main>
+  </body>
+</html>
