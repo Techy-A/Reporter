@@ -12,7 +12,7 @@
     "candidate_first_name": "Riya",
     "role_title": "Customer Support Associate",
     "round_name": "HR Round",
-    "start": "2026-12-18T04:30:00Z",
+    "start": "2026-12-19T04:30:00Z",
     "duration_min": 30,
     "mode": "video",
     "location": "https://meet.example.com/acme-support",
@@ -23,7 +23,7 @@
     "candidate_first_name": "Sneha",
     "role_title": "Customer Support Associate",
     "round_name": "HR Round",
-    "start": "2026-12-18T09:30:00Z",
+    "start": "2026-12-19T09:30:00Z",
     "duration_min": 30,
     "mode": "video",
     "location": "https://meet.example.com/acme-support",
@@ -34,7 +34,7 @@
     "candidate_first_name": "Aditya",
     "role_title": "Customer Support Associate",
     "round_name": "HR Round",
-    "start": "2026-12-19T04:30:00Z",
+    "start": "2026-12-21T04:30:00Z",
     "duration_min": 30,
     "mode": "video",
     "location": "https://meet.example.com/acme-support",
@@ -49,7 +49,10 @@
    ],
    "as_of": "2026-12-01"
   },
-  "/api/tickets": []
+  "/api/tickets": [],
+  "/api/me/interviews/1.ics": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Reporter//Interview//EN\r\nMETHOD:PUBLISH\r\nBEGIN:VEVENT\r\nUID:pp-1-1@peoplepilot\r\nDTSTAMP:20261218T130348Z\r\nDTSTART:20261219T043000Z\r\nDTEND:20261219T050000Z\r\nSUMMARY:Interview: Riya – Customer Support Associate (HR Round)\r\nLOCATION:https://meet.example.com/acme-support\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+  "/api/me/interviews/3.ics": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Reporter//Interview//EN\r\nMETHOD:PUBLISH\r\nBEGIN:VEVENT\r\nUID:pp-1-3@peoplepilot\r\nDTSTAMP:20261218T130348Z\r\nDTSTART:20261219T093000Z\r\nDTEND:20261219T100000Z\r\nSUMMARY:Interview: Sneha – Customer Support Associate (HR Round)\r\nLOCATION:https://meet.example.com/acme-support\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+  "/api/me/interviews/2.ics": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Reporter//Interview//EN\r\nMETHOD:PUBLISH\r\nBEGIN:VEVENT\r\nUID:pp-1-2@peoplepilot\r\nDTSTAMP:20261218T130348Z\r\nDTSTART:20261221T043000Z\r\nDTEND:20261221T050000Z\r\nSUMMARY:Interview: Aditya – Customer Support Associate (HR Round)\r\nLOCATION:https://meet.example.com/acme-support\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n"
  },
  "post": {
   "/api/ask": {

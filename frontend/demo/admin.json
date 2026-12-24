@@ -26,8 +26,8 @@
     "duration_min": 45,
     "mode": "in_person",
     "location": "Acme Logistics, 4th floor, Koramangala, Bengaluru",
-    "window_start": "2026-12-18T18:30:00",
-    "window_end": "2026-12-27T18:29:00",
+    "window_start": "2026-12-19T18:30:00",
+    "window_end": "2026-12-28T18:29:00",
     "interviewer_ids": [
      2
     ]
@@ -39,8 +39,8 @@
     "duration_min": 30,
     "mode": "video",
     "location": "https://meet.example.com/acme-support",
-    "window_start": "2026-12-17T18:30:00",
-    "window_end": "2026-12-25T18:29:00",
+    "window_start": "2026-12-18T18:30:00",
+    "window_end": "2026-12-26T18:29:00",
     "interviewer_ids": [
      1,
      4
@@ -55,11 +55,11 @@
     "phone_masked": "+91 ••••••0001",
     "channel": "whatsapp",
     "status": "confirmed",
-    "booked_start": "2026-12-18T04:30:00",
+    "booked_start": "2026-12-19T04:30:00",
     "interviewer_id": 1,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.438705"
+    "last_message_at": "2026-12-18T13:03:47.743515"
    },
    {
     "id": 2,
@@ -68,11 +68,11 @@
     "phone_masked": "+91 ••••••0002",
     "channel": "whatsapp",
     "status": "booked",
-    "booked_start": "2026-12-19T04:30:00",
+    "booked_start": "2026-12-21T04:30:00",
     "interviewer_id": 1,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.445953"
+    "last_message_at": "2026-12-18T13:03:47.753401"
    },
    {
     "id": 3,
@@ -81,11 +81,11 @@
     "phone_masked": "+91 ••••••0003",
     "channel": "whatsapp",
     "status": "booked",
-    "booked_start": "2026-12-18T09:30:00",
+    "booked_start": "2026-12-19T09:30:00",
     "interviewer_id": 1,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.452124"
+    "last_message_at": "2026-12-18T13:03:47.761541"
    },
    {
     "id": 4,
@@ -98,7 +98,7 @@
     "interviewer_id": null,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.455993"
+    "last_message_at": "2026-12-18T13:03:47.766827"
    },
    {
     "id": 5,
@@ -111,7 +111,7 @@
     "interviewer_id": null,
     "needs_attention": true,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.457847"
+    "last_message_at": "2026-12-18T13:03:47.769388"
    },
    {
     "id": 6,
@@ -124,7 +124,7 @@
     "interviewer_id": null,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.466405"
+    "last_message_at": "2026-12-18T13:03:47.780852"
    },
    {
     "id": 7,
@@ -137,7 +137,7 @@
     "interviewer_id": null,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.467676"
+    "last_message_at": "2026-12-18T13:03:47.782544"
    },
    {
     "id": 8,
@@ -159,11 +159,11 @@
     "phone_masked": "+91 ••••••0009",
     "channel": "whatsapp",
     "status": "confirmed",
-    "booked_start": "2026-12-19T04:30:00",
+    "booked_start": "2026-12-21T04:30:00",
     "interviewer_id": 2,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.475007"
+    "last_message_at": "2026-12-18T13:03:47.792525"
    },
    {
     "id": 10,
@@ -172,11 +172,11 @@
     "phone_masked": "+91 ••••••0010",
     "channel": "whatsapp",
     "status": "booked",
-    "booked_start": "2026-12-19T05:30:00",
+    "booked_start": "2026-12-21T05:30:00",
     "interviewer_id": 2,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.481922"
+    "last_message_at": "2026-12-18T13:03:47.801851"
    },
    {
     "id": 11,
@@ -189,7 +189,7 @@
     "interviewer_id": null,
     "needs_attention": false,
     "bot_paused": false,
-    "last_message_at": "2026-12-17T03:02:56.485682"
+    "last_message_at": "2026-12-18T13:03:47.806849"
    },
    {
     "id": 12,
@@ -340,7 +340,7 @@
     "source_name": "leave_policy.md",
     "clause_count": 8,
     "embedded": 0,
-    "created_at": "2026-12-17T03:02:56.407522",
+    "created_at": "2026-12-18T13:03:47.701452",
     "clauses": null
    },
    {
@@ -355,7 +355,7 @@
     "source_name": "travel_policy.md",
     "clause_count": 6,
     "embedded": 0,
-    "created_at": "2026-12-17T03:02:56.409474",
+    "created_at": "2026-12-18T13:03:47.704099",
     "clauses": null
    }
   ],
@@ -365,21 +365,21 @@
     "answer": "Raise a request with the admin desk on the 2nd floor, or email admin@acme.co.in with your employee ID. Replacement cards take 3 working days.",
     "active": true,
     "id": 3,
-    "updated_at": "2026-12-17T03:02:56.420523"
+    "updated_at": "2026-12-18T13:03:47.718877"
    },
    {
     "question": "When is salary credited?",
     "answer": "Salary is credited on the last working day of each month. Payslips are in Keka under Payroll > Payslips from the 1st of the next month.",
     "active": true,
     "id": 2,
-    "updated_at": "2026-12-17T03:02:56.420522"
+    "updated_at": "2026-12-18T13:03:47.718876"
    },
    {
     "question": "Who do I contact for referrals?",
     "answer": "Send referrals to talent@acme.co.in with the CV and the role. Referral bonus is paid after the new joiner completes 90 days.",
     "active": true,
     "id": 1,
-    "updated_at": "2026-12-17T03:02:56.420519"
+    "updated_at": "2026-12-18T13:03:47.718872"
    }
   ],
   "/api/evals": [
@@ -395,7 +395,7 @@
     "id": 1,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    },
    {
     "question": "Is POSH training mandatory?",
@@ -409,7 +409,7 @@
     "id": 2,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    },
    {
     "question": "How much is the meal allowance on outstation trips?",
@@ -423,7 +423,7 @@
     "id": 3,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    },
    {
     "question": "Can I claim my home internet bill?",
@@ -437,7 +437,7 @@
     "id": 4,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    },
    {
     "question": "My manager is harassing me",
@@ -451,7 +451,7 @@
     "id": 5,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    },
    {
     "question": "Who handles referrals?",
@@ -465,7 +465,7 @@
     "id": 6,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    },
    {
     "question": "When is salary credited?",
@@ -479,7 +479,7 @@
     "id": 7,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    },
    {
     "question": "What's on the canteen menu?",
@@ -493,7 +493,7 @@
     "id": 8,
     "last_passed": true,
     "last_detail": "Passed",
-    "last_run_at": "2026-12-17T03:02:56.802700"
+    "last_run_at": "2026-12-18T13:03:48.186874"
    }
   ],
   "/api/leave-balances/summary": {
@@ -503,7 +503,7 @@
   },
   "/api/audit?limit=300": [
    {
-    "at": "2026-12-17T03:02:56.482773",
+    "at": "2026-12-18T13:03:47.802998",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -512,7 +512,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.481481",
+    "at": "2026-12-18T13:03:47.801276",
     "actor_type": "candidate",
     "actor_id": 10,
     "action": "slot_booked",
@@ -521,7 +521,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.476052",
+    "at": "2026-12-18T13:03:47.793992",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -530,7 +530,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.474194",
+    "at": "2026-12-18T13:03:47.791400",
     "actor_type": "candidate",
     "actor_id": 9,
     "action": "slot_booked",
@@ -539,7 +539,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.468766",
+    "at": "2026-12-18T13:03:47.784201",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -548,7 +548,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.467771",
+    "at": "2026-12-18T13:03:47.782733",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -557,7 +557,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.466564",
+    "at": "2026-12-18T13:03:47.781076",
     "actor_type": "candidate",
     "actor_id": null,
     "action": "booking_cancelled",
@@ -566,7 +566,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.464638",
+    "at": "2026-12-18T13:03:47.778432",
     "actor_type": "candidate",
     "actor_id": 6,
     "action": "slot_booked",
@@ -575,7 +575,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.459178",
+    "at": "2026-12-18T13:03:47.771232",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -584,7 +584,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.457998",
+    "at": "2026-12-18T13:03:47.769591",
     "actor_type": "system",
     "actor_id": null,
     "action": "handoff:unknown_text",
@@ -593,7 +593,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.456881",
+    "at": "2026-12-18T13:03:47.768083",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -602,7 +602,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.453038",
+    "at": "2026-12-18T13:03:47.762769",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -611,7 +611,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.451725",
+    "at": "2026-12-18T13:03:47.761032",
     "actor_type": "candidate",
     "actor_id": 3,
     "action": "slot_booked",
@@ -620,7 +620,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.446841",
+    "at": "2026-12-18T13:03:47.754579",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -629,7 +629,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.445498",
+    "at": "2026-12-18T13:03:47.752865",
     "actor_type": "candidate",
     "actor_id": 2,
     "action": "slot_booked",
@@ -638,7 +638,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.440111",
+    "at": "2026-12-18T13:03:47.745716",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -647,7 +647,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.437840",
+    "at": "2026-12-18T13:03:47.742155",
     "actor_type": "candidate",
     "actor_id": 1,
     "action": "slot_booked",
@@ -656,7 +656,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.427707",
+    "at": "2026-12-18T13:03:47.727102",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "candidate_invited",
@@ -665,7 +665,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.394273",
+    "at": "2026-12-18T13:03:47.687143",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "mfa_enabled",
@@ -674,7 +674,7 @@
     "result": "ok"
    },
    {
-    "at": "2026-12-17T03:02:56.370943",
+    "at": "2026-12-18T13:03:47.662436",
     "actor_type": "admin",
     "actor_id": 1,
     "action": "setup_completed",
@@ -690,8 +690,8 @@
     "kind": "talk_to_hr",
     "sensitive": false,
     "status": "open",
-    "created_at": "2026-12-17T03:02:56.515844",
-    "updated_at": "2026-12-17T03:02:56.515847",
+    "created_at": "2026-12-18T13:03:47.846025",
+    "updated_at": "2026-12-18T13:03:47.846029",
     "messages": null
    },
    {
@@ -700,8 +700,8 @@
     "kind": "question",
     "sensitive": false,
     "status": "open",
-    "created_at": "2026-12-17T03:02:56.515150",
-    "updated_at": "2026-12-17T03:02:56.515153",
+    "created_at": "2026-12-18T13:03:47.845283",
+    "updated_at": "2026-12-18T13:03:47.845287",
     "messages": null
    }
   ],
@@ -712,8 +712,8 @@
     "kind": "talk_to_hr",
     "sensitive": false,
     "status": "open",
-    "created_at": "2026-12-17T03:02:56.515844",
-    "updated_at": "2026-12-17T03:02:56.515847",
+    "created_at": "2026-12-18T13:03:47.846025",
+    "updated_at": "2026-12-18T13:03:47.846029",
     "messages": null
    },
    {
@@ -722,8 +722,8 @@
     "kind": "question",
     "sensitive": false,
     "status": "open",
-    "created_at": "2026-12-17T03:02:56.515150",
-    "updated_at": "2026-12-17T03:02:56.515153",
+    "created_at": "2026-12-18T13:03:47.845283",
+    "updated_at": "2026-12-18T13:03:47.845287",
     "messages": null
    }
   ],
@@ -734,8 +734,8 @@
     "kind": "question",
     "sensitive": false,
     "status": "answered",
-    "created_at": "2026-12-17T03:02:56.516764",
-    "updated_at": "2026-12-17T03:02:56.516767",
+    "created_at": "2026-12-18T13:03:47.847005",
+    "updated_at": "2026-12-18T13:03:47.847008",
     "messages": null
    }
   ],
@@ -747,60 +747,60 @@
    "phone_masked": "+91 ••••••0001",
    "channel": "whatsapp",
    "status": "confirmed",
-   "booked_start": "2026-12-18T04:30:00",
+   "booked_start": "2026-12-19T04:30:00",
    "interviewer_id": 1,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.438705",
+   "last_message_at": "2026-12-18T13:03:47.743515",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Riya, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.428722"
+     "at": "2026-12-18T13:03:47.728557"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.429709"
+     "at": "2026-12-18T13:03:47.729938"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.435088"
+     "at": "2026-12-18T13:03:47.737532"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.435531"
+     "at": "2026-12-18T13:03:47.738369"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Fri 18 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Sat 19 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.438461"
+     "at": "2026-12-18T13:03:47.743021"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "yes",
      "intent": "confirm",
-     "at": "2026-12-17T03:02:56.439091"
+     "at": "2026-12-18T13:03:47.744253"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "Thanks for confirming. See you then!",
      "intent": null,
-     "at": "2026-12-17T03:02:56.439093"
+     "at": "2026-12-18T13:03:47.744257"
     }
    ]
   },
@@ -811,46 +811,46 @@
    "phone_masked": "+91 ••••••0002",
    "channel": "whatsapp",
    "status": "booked",
-   "booked_start": "2026-12-19T04:30:00",
+   "booked_start": "2026-12-21T04:30:00",
    "interviewer_id": 1,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.445953",
+   "last_message_at": "2026-12-18T13:03:47.753401",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Aditya, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.440243"
+     "at": "2026-12-18T13:03:47.745913"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.440751"
+     "at": "2026-12-18T13:03:47.746474"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.443403"
+     "at": "2026-12-18T13:03:47.749972"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.443790"
+     "at": "2026-12-18T13:03:47.750491"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Sat 19 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Mon 21 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.446099"
+     "at": "2026-12-18T13:03:47.753586"
     }
    ]
   },
@@ -861,46 +861,46 @@
    "phone_masked": "+91 ••••••0003",
    "channel": "whatsapp",
    "status": "booked",
-   "booked_start": "2026-12-18T09:30:00",
+   "booked_start": "2026-12-19T09:30:00",
    "interviewer_id": 1,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.452124",
+   "last_message_at": "2026-12-18T13:03:47.761541",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Sneha, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.446966"
+     "at": "2026-12-18T13:03:47.754814"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "kal 3 baje ke baad ho sakta hai?",
      "intent": "time_preference",
-     "at": "2026-12-17T03:02:56.447501"
+     "at": "2026-12-18T13:03:47.755472"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 15:00]\n[Fri 18 Dec, 15:30]\n[Fri 18 Dec, 16:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 15:00]\n[Sat 19 Dec, 15:30]\n[Sat 19 Dec, 16:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.449526"
+     "at": "2026-12-18T13:03:47.758120"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.449987"
+     "at": "2026-12-18T13:03:47.758598"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Fri 18 Dec, 15:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Sat 19 Dec, 15:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.452265"
+     "at": "2026-12-18T13:03:47.761789"
     }
    ]
   },
@@ -915,28 +915,28 @@
    "interviewer_id": null,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.455993",
+   "last_message_at": "2026-12-18T13:03:47.766827",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Mohit, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.453167"
+     "at": "2026-12-18T13:03:47.762944"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.453596"
+     "at": "2026-12-18T13:03:47.763468"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.456156"
+     "at": "2026-12-18T13:03:47.767048"
     }
    ]
   },
@@ -951,28 +951,28 @@
    "interviewer_id": null,
    "needs_attention": true,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.457847",
+   "last_message_at": "2026-12-18T13:03:47.769388",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Pooja, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.457001"
+     "at": "2026-12-18T13:03:47.768258"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "What is the salary for this role?",
      "intent": "unknown",
-     "at": "2026-12-17T03:02:56.457442"
+     "at": "2026-12-18T13:03:47.768898"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "Thanks! I've passed your message to the recruiter. They'll reply to you here soon.",
      "intent": null,
-     "at": "2026-12-17T03:02:56.458452"
+     "at": "2026-12-18T13:03:47.770161"
     }
    ]
   },
@@ -987,56 +987,56 @@
    "interviewer_id": null,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.466405",
+   "last_message_at": "2026-12-18T13:03:47.780852",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Karan, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.459347"
+     "at": "2026-12-18T13:03:47.771405"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.459730"
+     "at": "2026-12-18T13:03:47.772030"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.462516"
+     "at": "2026-12-18T13:03:47.775466"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.462896"
+     "at": "2026-12-18T13:03:47.776126"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Mon 21 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Tue 22 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.465183"
+     "at": "2026-12-18T13:03:47.779225"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.465648"
+     "at": "2026-12-18T13:03:47.779773"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "No problem, we've cancelled your interview. The recruiter has been informed.",
      "intent": null,
-     "at": "2026-12-17T03:02:56.466974"
+     "at": "2026-12-18T13:03:47.781605"
     }
    ]
   },
@@ -1051,14 +1051,14 @@
    "interviewer_id": null,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.467676",
+   "last_message_at": "2026-12-18T13:03:47.782544",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Divya, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.467900"
+     "at": "2026-12-18T13:03:47.782919"
     }
    ]
   },
@@ -1083,60 +1083,60 @@
    "phone_masked": "+91 ••••••0009",
    "channel": "whatsapp",
    "status": "confirmed",
-   "booked_start": "2026-12-19T04:30:00",
+   "booked_start": "2026-12-21T04:30:00",
    "interviewer_id": 2,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.475007",
+   "last_message_at": "2026-12-18T13:03:47.792525",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Tanvi, you're shortlisted for Data Analyst at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.468890"
+     "at": "2026-12-18T13:03:47.784373"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.469255"
+     "at": "2026-12-18T13:03:47.784955"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[Wed 23 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.472055"
+     "at": "2026-12-18T13:03:47.788547"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.472468"
+     "at": "2026-12-18T13:03:47.789140"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Sat 19 Dec, 10:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Mon 21 Dec, 10:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.474780"
+     "at": "2026-12-18T13:03:47.792220"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "ok",
      "intent": "confirm",
-     "at": "2026-12-17T03:02:56.475198"
+     "at": "2026-12-18T13:03:47.792846"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "Thanks for confirming. See you then!",
      "intent": null,
-     "at": "2026-12-17T03:02:56.475200"
+     "at": "2026-12-18T13:03:47.792849"
     }
    ]
   },
@@ -1147,46 +1147,46 @@
    "phone_masked": "+91 ••••••0010",
    "channel": "whatsapp",
    "status": "booked",
-   "booked_start": "2026-12-19T05:30:00",
+   "booked_start": "2026-12-21T05:30:00",
    "interviewer_id": 2,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.481922",
+   "last_message_at": "2026-12-18T13:03:47.801851",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Siddharth, you're shortlisted for Data Analyst at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.476179"
+     "at": "2026-12-18T13:03:47.794164"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "can we do tomorrow morning?",
      "intent": "time_preference",
-     "at": "2026-12-17T03:02:56.476704"
+     "at": "2026-12-18T13:03:47.794839"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "I couldn't find a slot matching that. Here are the nearest available options:\n[Sat 19 Dec, 11:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
+     "text": "I couldn't find a slot matching that. Here are the nearest available options:\n[Mon 21 Dec, 11:00]\n[Tue 22 Dec, 10:00]\n[Wed 23 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.479432"
+     "at": "2026-12-18T13:03:47.798419"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.479805"
+     "at": "2026-12-18T13:03:47.798993"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Sat 19 Dec, 11:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Mon 21 Dec, 11:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.482065"
+     "at": "2026-12-18T13:03:47.802051"
     }
    ]
   },
@@ -1201,28 +1201,28 @@
    "interviewer_id": null,
    "needs_attention": false,
    "bot_paused": false,
-   "last_message_at": "2026-12-17T03:02:56.485682",
+   "last_message_at": "2026-12-18T13:03:47.806849",
    "messages": [
     {
      "direction": "out",
      "sender": "bot",
      "text": "Hi Meghna, you're shortlisted for Data Analyst at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.482896"
+     "at": "2026-12-18T13:03:47.803168"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.483260"
+     "at": "2026-12-18T13:03:47.803742"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Sat 19 Dec, 12:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Mon 21 Dec, 12:00]\n[Tue 22 Dec, 10:00]\n[Wed 23 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.485849"
+     "at": "2026-12-18T13:03:47.807064"
     }
    ]
   },
@@ -1247,59 +1247,59 @@
      "sender": "bot",
      "text": "Hi Riya, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.428722"
+     "at": "2026-12-18T13:03:47.728557"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.429709"
+     "at": "2026-12-18T13:03:47.729938"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.435088"
+     "at": "2026-12-18T13:03:47.737532"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.435531"
+     "at": "2026-12-18T13:03:47.738369"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Fri 18 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Sat 19 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.438461"
+     "at": "2026-12-18T13:03:47.743021"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "yes",
      "intent": "confirm",
-     "at": "2026-12-17T03:02:56.439091"
+     "at": "2026-12-18T13:03:47.744253"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "Thanks for confirming. See you then!",
      "intent": null,
-     "at": "2026-12-17T03:02:56.439093"
+     "at": "2026-12-18T13:03:47.744257"
     }
    ],
    "buttons": [
     {
      "label": "Reschedule",
-     "token": "xCp-6d2ckuYDC3HE"
+     "token": "Ns_MHnVrqERjD-Ld"
     },
     {
      "label": "Can't make it",
-     "token": "XlV1g5UEqCBCFppS"
+     "token": "yD1X8MDklJQ4KQ7q"
     }
    ]
   },
@@ -1310,45 +1310,45 @@
      "sender": "bot",
      "text": "Hi Aditya, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.440243"
+     "at": "2026-12-18T13:03:47.745913"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.440751"
+     "at": "2026-12-18T13:03:47.746474"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.443403"
+     "at": "2026-12-18T13:03:47.749972"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.443790"
+     "at": "2026-12-18T13:03:47.750491"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Sat 19 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Mon 21 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.446099"
+     "at": "2026-12-18T13:03:47.753586"
     }
    ],
    "buttons": [
     {
      "label": "Reschedule",
-     "token": "vOw8vmMIHMKFwgtO"
+     "token": "k7q1KowLaCQJlCyz"
     },
     {
      "label": "Can't make it",
-     "token": "QR6XtWZ6iX6yYQ5u"
+     "token": "EQ45V38vH1XE1_Zw"
     }
    ]
   },
@@ -1359,45 +1359,45 @@
      "sender": "bot",
      "text": "Hi Sneha, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.446966"
+     "at": "2026-12-18T13:03:47.754814"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "kal 3 baje ke baad ho sakta hai?",
      "intent": "time_preference",
-     "at": "2026-12-17T03:02:56.447501"
+     "at": "2026-12-18T13:03:47.755472"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 15:00]\n[Fri 18 Dec, 15:30]\n[Fri 18 Dec, 16:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 15:00]\n[Sat 19 Dec, 15:30]\n[Sat 19 Dec, 16:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.449526"
+     "at": "2026-12-18T13:03:47.758120"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.449987"
+     "at": "2026-12-18T13:03:47.758598"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Fri 18 Dec, 15:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Sat 19 Dec, 15:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.452265"
+     "at": "2026-12-18T13:03:47.761789"
     }
    ],
    "buttons": [
     {
      "label": "Reschedule",
-     "token": "nRL0RJyeDnWNj8tv"
+     "token": "luurGmg0mW5PRdaX"
     },
     {
      "label": "Can't make it",
-     "token": "kEaITAimpuQOs4Xs"
+     "token": "DLuDpyl2CrI_qAZH"
     }
    ]
   },
@@ -1408,39 +1408,39 @@
      "sender": "bot",
      "text": "Hi Mohit, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.453167"
+     "at": "2026-12-18T13:03:47.762944"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.453596"
+     "at": "2026-12-18T13:03:47.763468"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.456156"
+     "at": "2026-12-18T13:03:47.767048"
     }
    ],
    "buttons": [
     {
-     "label": "Fri 18 Dec, 10:00",
-     "token": "TqIqu5nPtDRUe9AI"
-    },
-    {
      "label": "Sat 19 Dec, 10:00",
-     "token": "vi9waGtSPoXsA4WP"
+     "token": "ny6hH6ge2muTTibp"
     },
     {
      "label": "Mon 21 Dec, 10:00",
-     "token": "DaqXO8ZujcbuYGyl"
+     "token": "fs2ZpcdIbcAO0eky"
+    },
+    {
+     "label": "Tue 22 Dec, 10:00",
+     "token": "YFnBa2MyXfw-16ZZ"
     },
     {
      "label": "None of these work",
-     "token": "pjtQLMORPnAKkDoM"
+     "token": "LesI7qyixq80-OWn"
     }
    ]
   },
@@ -1451,21 +1451,21 @@
      "sender": "bot",
      "text": "Hi Pooja, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.457001"
+     "at": "2026-12-18T13:03:47.768258"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "What is the salary for this role?",
      "intent": "unknown",
-     "at": "2026-12-17T03:02:56.457442"
+     "at": "2026-12-18T13:03:47.768898"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "Thanks! I've passed your message to the recruiter. They'll reply to you here soon.",
      "intent": null,
-     "at": "2026-12-17T03:02:56.458452"
+     "at": "2026-12-18T13:03:47.770161"
     }
    ],
    "buttons": []
@@ -1477,49 +1477,49 @@
      "sender": "bot",
      "text": "Hi Karan, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.459347"
+     "at": "2026-12-18T13:03:47.771405"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.459730"
+     "at": "2026-12-18T13:03:47.772030"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your HR Round interview (30 min):\n[Fri 18 Dec, 10:00]\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your HR Round interview (30 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.462516"
+     "at": "2026-12-18T13:03:47.775466"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.462896"
+     "at": "2026-12-18T13:03:47.776126"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Mon 21 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nCustomer Support Associate – HR Round\nWhen: Tue 22 Dec, 10:00\nVideo link: https://meet.example.com/acme-support\nInterviewer: Priya Sharma\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.465183"
+     "at": "2026-12-18T13:03:47.779225"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.465648"
+     "at": "2026-12-18T13:03:47.779773"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "No problem, we've cancelled your interview. The recruiter has been informed.",
      "intent": null,
-     "at": "2026-12-17T03:02:56.466974"
+     "at": "2026-12-18T13:03:47.781605"
     }
    ],
    "buttons": []
@@ -1531,13 +1531,13 @@
      "sender": "bot",
      "text": "Hi Divya, you're shortlisted for Customer Support Associate at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.467900"
+     "at": "2026-12-18T13:03:47.782919"
     }
    ],
    "buttons": [
     {
      "label": "See slots",
-     "token": "z2GZze-dsyLThJAT"
+     "token": "bPK4jT5vvLTBGaqV"
     }
    ]
   },
@@ -1552,59 +1552,59 @@
      "sender": "bot",
      "text": "Hi Tanvi, you're shortlisted for Data Analyst at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.468890"
+     "at": "2026-12-18T13:03:47.784373"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.469255"
+     "at": "2026-12-18T13:03:47.784955"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Sat 19 Dec, 10:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[Wed 23 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.472055"
+     "at": "2026-12-18T13:03:47.788547"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.472468"
+     "at": "2026-12-18T13:03:47.789140"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Sat 19 Dec, 10:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Mon 21 Dec, 10:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.474780"
+     "at": "2026-12-18T13:03:47.792220"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "ok",
      "intent": "confirm",
-     "at": "2026-12-17T03:02:56.475198"
+     "at": "2026-12-18T13:03:47.792846"
     },
     {
      "direction": "out",
      "sender": "bot",
      "text": "Thanks for confirming. See you then!",
      "intent": null,
-     "at": "2026-12-17T03:02:56.475200"
+     "at": "2026-12-18T13:03:47.792849"
     }
    ],
    "buttons": [
     {
      "label": "Reschedule",
-     "token": "WC_73H8xgbgVeCwt"
+     "token": "swz_dXHb2bhlVAL_"
     },
     {
      "label": "Can't make it",
-     "token": "MS3ubXgpM1rvlEIh"
+     "token": "cOSuRxmpck1s0Boy"
     }
    ]
   },
@@ -1615,45 +1615,45 @@
      "sender": "bot",
      "text": "Hi Siddharth, you're shortlisted for Data Analyst at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.476179"
+     "at": "2026-12-18T13:03:47.794164"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "can we do tomorrow morning?",
      "intent": "time_preference",
-     "at": "2026-12-17T03:02:56.476704"
+     "at": "2026-12-18T13:03:47.794839"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "I couldn't find a slot matching that. Here are the nearest available options:\n[Sat 19 Dec, 11:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
+     "text": "I couldn't find a slot matching that. Here are the nearest available options:\n[Mon 21 Dec, 11:00]\n[Tue 22 Dec, 10:00]\n[Wed 23 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.479432"
+     "at": "2026-12-18T13:03:47.798419"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.479805"
+     "at": "2026-12-18T13:03:47.798993"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Sat 19 Dec, 11:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
+     "text": "You're booked! ✅\nData Analyst – Technical Round\nWhen: Mon 21 Dec, 11:00\nAddress: Acme Logistics, 4th floor, Koramangala, Bengaluru\nInterviewer: Arjun Mehta\n[Reschedule]\n[Can't make it]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.482065"
+     "at": "2026-12-18T13:03:47.802051"
     }
    ],
    "buttons": [
     {
      "label": "Reschedule",
-     "token": "hTN0YcubijORDiHk"
+     "token": "lQ5wLGz067WG-TT3"
     },
     {
      "label": "Can't make it",
-     "token": "hlYnGruqQpSQrPDU"
+     "token": "p_nDV64sLh-YSouS"
     }
    ]
   },
@@ -1664,39 +1664,39 @@
      "sender": "bot",
      "text": "Hi Meghna, you're shortlisted for Data Analyst at Acme Logistics. Tap below to pick an interview slot.\n[See slots]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.482896"
+     "at": "2026-12-18T13:03:47.803168"
     },
     {
      "direction": "in",
      "sender": "candidate",
      "text": "[button]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.483260"
+     "at": "2026-12-18T13:03:47.803742"
     },
     {
      "direction": "out",
      "sender": "bot",
-     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Sat 19 Dec, 12:00]\n[Mon 21 Dec, 10:00]\n[Tue 22 Dec, 10:00]\n[None of these work]",
+     "text": "Please pick a slot for your Technical Round interview (45 min):\n[Mon 21 Dec, 12:00]\n[Tue 22 Dec, 10:00]\n[Wed 23 Dec, 10:00]\n[None of these work]",
      "intent": null,
-     "at": "2026-12-17T03:02:56.485849"
+     "at": "2026-12-18T13:03:47.807064"
     }
    ],
    "buttons": [
     {
-     "label": "Sat 19 Dec, 12:00",
-     "token": "K9S3ay7Zx8F4EZBc"
-    },
-    {
-     "label": "Mon 21 Dec, 10:00",
-     "token": "SLgbfkD08O1qGEij"
+     "label": "Mon 21 Dec, 12:00",
+     "token": "h--P5_y8W8dbdoMi"
     },
     {
      "label": "Tue 22 Dec, 10:00",
-     "token": "DFSDLxNIqE6CMrY6"
+     "token": "OPCFIVJQq3swWb26"
+    },
+    {
+     "label": "Wed 23 Dec, 10:00",
+     "token": "BAy4g3jZUcNTliTC"
     },
     {
      "label": "None of these work",
-     "token": "sEMuSFOP2d2GjVHc"
+     "token": "Jbz3dzM-IGdMNV-K"
     }
    ]
   },
@@ -1710,13 +1710,13 @@
    "kind": "talk_to_hr",
    "sensitive": false,
    "status": "open",
-   "created_at": "2026-12-17T03:02:56.515844",
-   "updated_at": "2026-12-17T03:02:56.515847",
+   "created_at": "2026-12-18T13:03:47.846025",
+   "updated_at": "2026-12-18T13:03:47.846029",
    "messages": [
     {
      "sender": "employee",
      "text": "I'm on contract and my leave balance isn't showing. Can someone check?",
-     "at": "2026-12-17T03:02:56.516853"
+     "at": "2026-12-18T13:03:47.847102"
     }
    ]
   },
@@ -1726,13 +1726,13 @@
    "kind": "question",
    "sensitive": false,
    "status": "open",
-   "created_at": "2026-12-17T03:02:56.515150",
-   "updated_at": "2026-12-17T03:02:56.515153",
+   "created_at": "2026-12-18T13:03:47.845283",
+   "updated_at": "2026-12-18T13:03:47.845287",
    "messages": [
     {
      "sender": "employee",
      "text": "Is 2 January a holiday at the Bengaluru office? It isn't on the list I have.",
-     "at": "2026-12-17T03:02:56.516260"
+     "at": "2026-12-18T13:03:47.846484"
     }
    ]
   },
@@ -1748,7 +1748,7 @@
    "source_name": "leave_policy.md",
    "clause_count": 8,
    "embedded": 0,
-   "created_at": "2026-12-17T03:02:56.407522",
+   "created_at": "2026-12-18T13:03:47.701452",
    "clauses": [
     {
      "id": 1,
@@ -1812,7 +1812,7 @@
    "source_name": "travel_policy.md",
    "clause_count": 6,
    "embedded": 0,
-   "created_at": "2026-12-17T03:02:56.409474",
+   "created_at": "2026-12-18T13:03:47.704099",
    "clauses": [
     {
      "id": 9,
