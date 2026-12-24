@@ -132,6 +132,10 @@ def main(out_dir: str) -> None:
         assert p.post("/api/auth/verify", headers=H, json={"email": email, "code": code}).status_code == 204
         portal = grab(p, ["/api/me", "/api/me/interviews", "/api/me/leave", "/api/tickets"])
         portal.update(grab(p, [f"/api/tickets/{t['id']}" for t in portal["/api/tickets"]]))
+        for i in portal["/api/me/interviews"]:  # calendar files, stored as text
+            res = p.get(f"/api/me/interviews/{i['id']}.ics")
+            assert res.status_code == 200, res.text
+            portal[f"/api/me/interviews/{i['id']}.ics"] = res.text
         answers = {}
         for q in PORTAL_QUESTIONS:
             res = p.post("/api/ask", headers=H, json={"text": q})

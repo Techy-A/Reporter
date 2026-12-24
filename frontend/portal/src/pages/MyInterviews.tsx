@@ -240,6 +240,11 @@ function Card({ i, now, upcoming, badge, children }: {
             </a>
           )}
           <a className={`btn${isLink ? " p-ics-icon" : " p-ics"}`} href={`/api/me/interviews/${i.id}.ics`}
+             onClick={import.meta.env.VITE_DEMO ? (e) => {
+               e.preventDefault();  // the static demo has no server to serve this link
+               const path = `/api/me/interviews/${i.id}.ics`;  // read now: React clears the event after the click
+               void import("@pp/shared/src/demo").then((d) => d.demoDownload(path, `interview-${i.id}.ics`));
+             } : undefined}
              aria-label="Add to my calendar (.ics)" title="Add to my calendar (.ics)">
             <CalIcon />{!isLink && <span>Add to calendar (.ics)</span>}
           </a>
